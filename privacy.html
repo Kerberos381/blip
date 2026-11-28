@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blip Privacy Policy</title><style>
+:root{--bg:#ffffff;--fg:#1c1830;--muted:#5b5670;--card:#f5f2ff;--accent:#7c5cff}
+@media (prefers-color-scheme:dark){:root{--bg:#121019;--fg:#f2effa;--muted:#aaa4bf;--card:#1f1b2c;--accent:#a996ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;gap:16px;align-items:center;margin-bottom:24px}header img{width:72px;height:72px;border-radius:18px}
+h1{font-size:28px;margin:0}h2{font-size:20px;margin-top:32px}p,li{color:var(--fg)}small,.muted{color:var(--muted)}
+.card{background:var(--card);border-radius:16px;padding:16px 20px;margin:16px 0}a{color:var(--accent)}
+</style></head><body><main>
+<header><img src="icon.png" alt="Blip icon"><div><h1>Blip Privacy Policy</h1><span class="muted">Effective November 28, 2026</span></div></header>
+<div class="card"><strong>Summary:</strong> Blip has no servers, no accounts, no analytics and no ads. We, the developer, never receive your voice, your commands or your keys. Blip sends data only to the services <em>you</em> configure, and only when you send a command.</div>
+<h2>What Blip handles</h2>
+<ul>
+<li><strong>Voice recordings.</strong> When you tap Blip and speak, the watch records a short audio clip. It is sent to xAI's speech-to-text service (api.x.ai) using your own xAI API key, then deleted from the device.</li>
+<li><strong>Command text.</strong> The transcribed or typed command is sent to the destination you chose: your Grok Bot routine webhook, or the xAI API.</li>
+<li><strong>Keys and settings.</strong> Your xAI API key and webhook key are stored only in the Apple Keychain on your device ("this device only", not synced to iCloud). Settings and a short history of your last 25 commands are stored locally on your device.</li>
+<li><strong>iPhone relay (optional).</strong> If you install the iPhone app, the watch can pass commands to it over Apple's encrypted WatchConnectivity link, and the iPhone sends them to the same services.</li>
+</ul>
+<h2>Third parties</h2>
+<p>Data you send is processed by the services you configure, under their own privacy policies: xAI (<a href="https://x.ai/legal/privacy-policy">x.ai/legal/privacy-policy</a>) and, for Grok Bot webhooks, the Grok Bot service. Blip asks for your agreement before anything is sent. In Demo mode, nothing leaves your device.</p>
+<h2>What Blip does not do</h2>
+<ul><li>No tracking, advertising or analytics SDKs.</li><li>No collection of data by the developer.</li><li>No sale or sharing of data with anyone other than the services you set up.</li></ul>
+<h2>Children</h2><p>Blip is not directed at children under 13.</p>
+<h2>Your choices</h2><p>You can remove your keys at any time in Settings, clear the command history, or delete the app to remove all local data.</p>
+<h2>Contact</h2><p>Questions: see <a href="./">Help &amp; Support</a>.</p>
+<p class="muted"><small>Blip is an independent app and is not affiliated with, endorsed by, or sponsored by xAI or X Corp. Grok is a trademark of its owner.</small></p>
+</main></body></html>

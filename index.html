@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Blip Help and Support</title><style>
+:root{--bg:#ffffff;--fg:#1c1830;--muted:#5b5670;--card:#f5f2ff;--accent:#7c5cff}
+@media (prefers-color-scheme:dark){:root{--bg:#121019;--fg:#f2effa;--muted:#aaa4bf;--card:#1f1b2c;--accent:#a996ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;gap:16px;align-items:center;margin-bottom:24px}header img{width:72px;height:72px;border-radius:18px}
+h1{font-size:28px;margin:0}h2{font-size:20px;margin-top:32px}p,li{color:var(--fg)}small,.muted{color:var(--muted)}
+.card{background:var(--card);border-radius:16px;padding:16px 20px;margin:16px 0}a{color:var(--accent)}
+</style></head><body><main>
+<header><img src="icon.png" alt="Blip icon"><div><h1>Blip</h1><span class="muted">Tap. Talk. Done. Voice commands from your Apple Watch to your AI bot.</span></div></header>
+<h2>Getting started</h2>
+<ol>
+<li>Open Blip on your Apple Watch and agree to the data notice. Or tap <em>Try the demo</em> to play without any keys.</li>
+<li><strong>Grok Bot:</strong> in the Grok Bot app, ask your Bot to create a routine that runs when a webhook is called and to carry out the <code>command</code> field of the JSON body. Copy the routine's <em>POST to</em> URL and key.</li>
+<li>Paste them into the Blip iPhone app (Destination › Grok Bot) and tap <em>Send to Watch</em>. You can also paste them on the watch in Settings.</li>
+<li>For one-tap voice, add an xAI API key from <a href="https://console.x.ai">console.x.ai</a>. It's used for speech-to-text. Typed commands don't need it.</li>
+<li>Tap Blip, speak, and pause. Blip sends your command and gives you a happy tap.</li>
+</ol>
+<h2>Shortcuts</h2>
+<ul><li><strong>Complication:</strong> add Blip to your watch face for one-tap recording.</li><li><strong>Action Button (Apple Watch Ultra):</strong> Settings › Action Button › Shortcut › <em>Talk to Blip</em>.</li><li><strong>Siri:</strong> "Talk to Blip".</li></ul>
+<h2>Troubleshooting</h2>
+<ul>
+<li><em>"API key rejected"</em>: check that the key is correct and that your xAI account has credits.</li>
+<li><em>"Webhook not found"</em>: copy the routine URL again from the Grok Bot app.</li>
+<li><em>"Voice needs an xAI key"</em>: add a key, or type your command instead.</li>
+<li><em>Nothing happens in Grok Bot</em>: a successful send means the routine <em>started</em>. Check the result in your Bot's chat.</li>
+</ul>
+<h2>Contact</h2>
+<p>Open an issue at <a href="https://github.com/Kerberos381/blip/issues">github.com/Kerberos381/blip/issues</a>.</p>
+<p><a href="privacy.html">Privacy Policy</a></p>
+<p class="muted"><small>Blip is an independent app and is not affiliated with, endorsed by, or sponsored by xAI or X Corp.</small></p>
+</main></body></html>
