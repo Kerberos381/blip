@@ -7,21 +7,30 @@ header{display:flex;gap:16px;align-items:center;margin-bottom:24px}header img{wi
 h1{font-size:28px;margin:0}h2{font-size:20px;margin-top:32px}p,li{color:var(--fg)}small,.muted{color:var(--muted)}
 .card{background:var(--card);border-radius:16px;padding:16px 20px;margin:16px 0}a{color:var(--accent)}
 </style></head><body><main>
-<header><img src="icon.png" alt="Blip icon"><div><h1>Blip Privacy Policy</h1><span class="muted">Effective November 28, 2026</span></div></header>
-<div class="card"><strong>Summary:</strong> Blip has no servers, no accounts, no analytics and no ads. We, the developer, never receive your voice, your commands or your keys. Blip sends data only to the services <em>you</em> configure, and only when you send a command.</div>
-<h2>What Blip handles</h2>
+<header><img src="icon.png" alt="Blip icon"><div><h1>Blip Privacy Policy</h1><span class="muted">Effective November 30, 2026 (Blip 2.0)</span></div></header>
+<div class="card"><strong>Summary:</strong> Your keys stay on your iPhone and Apple Watch. Each key is sent only to the service it unlocks. Never to us. Blip has no servers, no accounts, no analytics and no ads. The developer never receives your voice, your messages, your keys or your payment details.</div>
+<h2>What Blip sends, and where</h2>
 <ul>
-<li><strong>Voice recordings.</strong> When you tap Blip and speak, the watch records a short audio clip. It is sent to xAI's speech-to-text service (api.x.ai) using your own xAI API key, then deleted from the device.</li>
-<li><strong>Command text.</strong> The transcribed or typed command is sent to the destination you chose: your Grok Bot routine webhook, or the xAI API.</li>
-<li><strong>Keys and settings.</strong> Your xAI API key and webhook key are stored only in the Apple Keychain on your device ("this device only", not synced to iCloud). Settings and a short history of your last 25 commands are stored locally on your device.</li>
-<li><strong>iPhone relay (optional).</strong> If you install the iPhone app, the watch can pass commands to it over Apple's encrypted WatchConnectivity link, and the iPhone sends them to the same services.</li>
+<li><strong>Voice.</strong> When you talk, the watch records a short audio clip. It goes to xAI's speech-to-text service (api.x.ai) with your own xAI API key, and is then deleted from the device.</li>
+<li><strong>Message text.</strong> The transcribed or typed message goes to the destination you chose: your Grok Bot routine webhook, or the xAI API. Blip is one-way: it only sends. Answers appear in Grok, not in Blip.</li>
+<li><strong>iPhone relay (optional).</strong> If the watch can't reach the internet, it can pass a message to Blip on your iPhone over Apple's encrypted watch connection. The iPhone sends it to the same service.</li>
 </ul>
+<h2>What Blip keeps on your devices</h2>
+<ul>
+<li><strong>Keys and webhook.</strong> Your xAI API key, Grok Bot webhook URL and webhook key are kept in the Apple Keychain, on this device only. They are not synced to iCloud and don't move to a new device from a backup.</li>
+<li><strong>Copying to your Watch.</strong> Keys go from your iPhone to your Watch only when you tap <em>Copy settings and keys to Watch</em>. They travel once over Apple's encrypted watch connection, and the system keeps no copy afterwards.</li>
+<li><strong>History.</strong> Your last 25 messages, and any text answer from the xAI API, are kept on the watch so you can look at them. You can clear them in History.</li>
+<li><strong>Messages waiting to send.</strong> If your watch has no connection, Blip keeps the message (text, or the voice clip) on the watch until it can send it, then deletes the saved copy. At most 10 are kept.</li>
+<li><strong>Free send count.</strong> Blip counts how many messages you sent, to give you 10 free sends. The count is kept in each device's Keychain and shared between your iPhone and Watch. It holds no message content.</li>
+</ul>
+<h2>Purchases</h2>
+<p>Blip is free to download with 10 free sends, then a one-time in-app purchase unlocks it. Apple handles the payment. Blip only learns whether the unlock was bought, and never sees your payment details. If you bought Blip 1.0, Blip checks with Apple when you first downloaded it, so you don't pay again. The unlock pays for the app only. xAI bills your own xAI account for API use, and Grok Bot runs on your own Grok plan.</p>
 <h2>Third parties</h2>
-<p>Data you send is processed by the services you configure, under their own privacy policies: xAI (<a href="https://x.ai/legal/privacy-policy">x.ai/legal/privacy-policy</a>) and, for Grok Bot webhooks, the Grok Bot service. Blip asks for your agreement before anything is sent. In Demo mode, nothing leaves your device.</p>
+<p>Data you send is processed by the services you set up, under their own privacy policies: xAI (<a href="https://x.ai/legal/privacy-policy">x.ai/legal/privacy-policy</a>) and, for Grok Bot webhooks, the Grok Bot service. Apple processes purchases under its own policy. Blip asks for your agreement before anything is sent. In demo mode, nothing leaves your device.</p>
 <h2>What Blip does not do</h2>
-<ul><li>No tracking, advertising or analytics SDKs.</li><li>No collection of data by the developer.</li><li>No sale or sharing of data with anyone other than the services you set up.</li></ul>
+<ul><li>No tracking, advertising or analytics.</li><li>No data collected by the developer.</li><li>No sale or sharing of data with anyone other than the services you set up.</li></ul>
 <h2>Children</h2><p>Blip is not directed at children under 13.</p>
-<h2>Your choices</h2><p>You can remove your keys at any time in Settings, clear the command history, or delete the app to remove all local data.</p>
+<h2>Your choices</h2><p>You can remove your keys from your iPhone and your Watch at any time on the iPhone home screen (the xAI key also in watch Settings), clear History on the watch, or delete the app to remove its local data.</p>
 <h2>Contact</h2><p>Questions: see <a href="./">Help &amp; Support</a>.</p>
 <p class="muted"><small>Blip is an independent app and is not affiliated with, endorsed by, or sponsored by xAI or X Corp. Grok is a trademark of its owner.</small></p>
 </main></body></html>
